@@ -11,7 +11,6 @@ WeChat AI Bot — 基于 iLink 协议的微信智能对话机器人
 - 调用 AI API 生成回复（兼容 OpenAI / Claude 格式）
 - 分段发送长消息
 
-作者：bosuxin
 协议参考：https://wechatbot.dev/zh/protocol
 """
 
